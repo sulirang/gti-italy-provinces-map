@@ -1,0 +1,4 @@
+*.geojson -text
+*.html text eol=lf
+*.md text eol=lf
+
